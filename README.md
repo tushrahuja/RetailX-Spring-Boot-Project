@@ -1,4 +1,4 @@
-# 🛒 Online Shop - E-Commerce REST API
+# 🛒 RetailX - E-Commerce Spring Boot REST API Project
 
 A full-stack **E-Commerce Application** with a robust Spring Boot backend demonstrating complete CRUD operations, JWT authentication, and role-based access control.
 
